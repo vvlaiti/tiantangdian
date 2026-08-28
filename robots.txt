@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vvlaiti.github.io/tiantangdian/sitemap.xml
